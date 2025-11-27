@@ -1,0 +1,173 @@
+nav ul {
+    display: flex;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+   background-image:linear-gradient(to right,blue,rgb(10, 3, 3));
+    /* background-color: rgb(26, 26, 28); */
+    color: rgb(232, 231, 234);
+    padding: 9px ;
+    position:relative;
+
+}
+.logo{
+   font-size: 20px; 
+   
+   font-family: "Monsieur La Doulaise", cursive;
+  font-weight: bold;
+  font-style: normal;
+
+
+}
+nav ul {
+
+    display: flex;
+   align-items: center;
+       gap:12px;
+
+}
+
+nav ul li{
+    list-style: none;
+    font-size: 17px;
+}
+nav ul li a{
+    color: aliceblue;
+    text-decoration: none;
+}
+a:hover{
+    transition;all 1s;
+    color: rgb(80, 194, 205);
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.hero{
+    background-image: linear-gradient(to right,rgb(41, 255, 255),rgb(210, 64, 210));
+    color: rgb(33, 105, 168);
+    height:50vh;
+    display: flex;
+    justify-content:center;
+    gap: 13px;
+    align-items: center;
+  }
+.heroleft .one{
+     font-size: 32px;
+     font-weight: bold ;
+     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+}
+.heroright img{
+    border-radius:50% ;
+    border: 1px solid black;
+}
+.button{
+    padding:4px ;
+    /* background-image: linear-gradient(to right,rgb(139, 221, 221),rgb(146, 43, 146)); */
+    background-color: rgb(58, 28, 86);
+    color: aliceblue;
+    border:2px solid rgb(78, 25, 78);
+    border-radius: 7px 9px;
+    cursor:pointer;
+    font-size: 10px;
+    font-weight: bolder;
+    margin: 2px 2px;
+    transition: all 1s;
+}
+  .project{
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+        display: flex; 
+        background-image: linear-gradient(to right,rgb(41, 255, 255),rgb(225, 163, 225));
+       font-size: 15px;
+      border: 1px solid rgb(158, 214, 242);;
+       align-items: center;
+    }
+    .projectimg img{
+       
+        padding: 1px;
+        /* border: 1px solid black; */
+        border-radius: 80px;
+        padding: 69px 0;
+        margin: 45px;
+        
+        
+
+    }
+    .projectinfo{
+ display: flex;
+flex-direction: column;
+align-items: center;
+padding: 23px;
+    }
+    .projectinfo .text{
+        font-size:20px;
+        padding: 10px 0;
+        font-weight: bold;
+
+    }
+    .projectinfo p{
+        padding: 42px 0;
+
+        
+    }
+    .rowreverse{
+        flex-direction: row-reverse;
+    }
+    footer{
+        background-color: rgb(27, 48, 58);
+       padding: 2px;
+       color: aliceblue;
+       text-align:center;
+       font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif  ;
+    }
+    .button:hover{
+background-color: rgb(178, 77, 163);
+    }
+    @media screen and (max-width:950px){
+        nav{
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+           
+        }
+        .hero{
+            flex-direction: column-reverse;
+          
+        }
+        .heroleft{
+            align-items:center ;
+        }
+        .project{
+            padding: 2px;
+        }
+    }
+     @media screen and (max-width:550px)
+     {  
+       .heroleft{
+font-size: 10px;
+       } 
+       .project{
+        flex-wrap: wrap;
+        padding: 10px;
+       }
+      
+       .heroleft .two{
+        font-size:10px;
+        flex-direction: column;
+        gap:10px;
+        text-align: center;
+    align-items: center;}
+img{
+    width:190px;
+    height:110px;
+
+
+}
+.projectinfo{
+    padding: 15px ;
+
+}
+       }
+     
